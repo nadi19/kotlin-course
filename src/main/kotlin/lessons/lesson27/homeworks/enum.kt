@@ -1,4 +1,4 @@
-package lessons.lesson27
+package lessons.lesson27.homeworks
 
 //Задание 1
 //Создай Enum со статусами прохождения теста (passed, broken, failed).
