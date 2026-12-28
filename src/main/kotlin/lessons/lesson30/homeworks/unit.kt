@@ -1,4 +1,4 @@
-package lessons.lesson30
+package lessons.lesson30.homeworks
 
 
 import org.junit.jupiter.api.Assertions.*
